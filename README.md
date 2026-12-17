@@ -5,9 +5,9 @@ Entry for make.fun **Free Solana Hourly Bars Sprint: 72h Net PnL (Top 10 Paid)**
 long-only hourly strategy over FARTCOIN, JITOSOL, POPCAT, RAY, SOL, WETH, WIF.
 Python 3.13 standard library only; `vendor/makefun_bars.py` is the kit SDK.
 
-![make.fun](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e.svg)
-![rank](https://make.fun/badge/bal-mond/solana-tidy-20261217/rank.svg)
-![reward](https://make.fun/badge/bal-mond/solana-tidy-20261217/reward.svg)
+[![make.fun](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e)
+[![rank](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e/bal-mond/solana-tidy-20261217/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e)
+[![reward](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e/bal-mond/solana-tidy-20261217/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e)
 
 ## Method
 
